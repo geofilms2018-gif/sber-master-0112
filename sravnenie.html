@@ -1,6 +1,6 @@
 <!doctype html><html lang="ru"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
-<title>Сбер · фон финала — сравнение</title>
+<title>Сбер · свечение финала</title>
 <style>
 @font-face{font-family:"SB Sans Display";src:url(https://show.geohax.pro/sber/f/sbd-600.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:"SB Sans Text";src:url(https://show.geohax.pro/sber/f/sbt-400.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -29,57 +29,33 @@ h2 small{font:400 14px "SB Sans Text",system-ui,sans-serif;color:var(--mut)}
 .tl{display:flex;align-items:center;gap:10px;margin:10px 0 4px}
 .tl input[type=range]{flex:1;accent-color:var(--acc);height:26px;cursor:pointer}
 </style></head><body><main>
-<h1>Фон финала — сравнение</h1>
-<p class="sub">Правка Лео 01.12: Октябрь — фон с 12 с, Башня — с момента падения кольца. A — градиент (первый вариант), B — свечение «как в Лужниках» (по слову Гео). Лужники — для сравнения.</p>
-<h2 style="margin:26px 0 10px">Лужники — финал (для сравнения)</h2>
+<h1>Свечение в финале</h1>
+<p class="sub">Октябрь — с 12 с, Башня — с момента падения кольца. Свечение как в финале Лужников.</p>
 <section data-mm data-fps="25" data-nf="500">
 <h2>Лужники</h2>
 <div class="stage wide"><video data-src="s/luzh.mp4" playsinline muted loop preload="metadata"></video></div>
 <div class="ctl"></div>
 </section>
-<section data-mm data-fps="25" data-nf="500">
-<h2>Лужники — на здании</h2>
-<div class="stage "><video data-src="s/luzh_maket.mp4" playsinline muted loop preload="metadata"></video></div>
-<div class="ctl"></div>
-</section>
-<h2 style="margin:26px 0 10px">Октябрь</h2>
 <section data-mm data-fps="30" data-nf="450">
-<h2>Октябрь · A — градиент (v47)</h2>
-<div class="stage wide"><video data-src="s/okt_A_gradient.mp4" playsinline muted loop preload="metadata"></video></div>
-<div class="ctl"></div>
-</section>
-<section data-mm data-fps="30" data-nf="450">
-<h2>Октябрь · B — свечение как в Лужниках (v48)</h2>
-<div class="stage wide"><video data-src="s/okt_B_svechenie.mp4" playsinline muted loop preload="metadata"></video></div>
-<div class="ctl"></div>
-</section>
-<h2 style="margin:26px 0 10px">Башня Останкино</h2>
-<section data-mm data-fps="30" data-nf="900" data-typ>
-<h2>Башня · A — градиент (v17.5)</h2>
-<div class="bar"><div class="seg" data-pref="s/bash_A_"><button data-v="1" aria-pressed="true">Без затемнения</button><button data-v="2" aria-pressed="false">Появление</button><button data-v="3" aria-pressed="false">Затухание</button></div></div>
-<div class="stage "><video data-src="s/bash_A_1.mp4" playsinline muted loop preload="metadata"></video></div>
-<div class="ctl"></div>
-</section>
-<section data-mm data-fps="30" data-nf="900">
-<h2>Башня · A — на здании</h2>
-<div class="stage "><video data-src="s/bash_A_maket.mp4" playsinline muted loop preload="metadata"></video></div>
+<h2>Октябрь</h2>
+<div class="stage wide"><video data-src="s/okt.mp4" playsinline muted loop preload="metadata"></video></div>
 <div class="ctl"></div>
 </section>
 <section data-mm data-fps="30" data-nf="900" data-typ>
-<h2>Башня · B — свечение как в Лужниках (v17.6)</h2>
-<div class="bar"><div class="seg" data-pref="s/bash_B_"><button data-v="1" aria-pressed="true">Без затемнения</button><button data-v="2" aria-pressed="false">Появление</button><button data-v="3" aria-pressed="false">Затухание</button></div></div>
-<div class="stage "><video data-src="s/bash_B_1.mp4" playsinline muted loop preload="metadata"></video></div>
+<h2>Башня Останкино</h2>
+<div class="bar"><div class="seg" data-pref="s/bash_"><button data-v="1" aria-pressed="true">Без затемнения</button><button data-v="2" aria-pressed="false">Появление</button><button data-v="3" aria-pressed="false">Затухание</button></div></div>
+<div class="stage "><video data-src="s/bash_1.mp4" playsinline muted loop preload="metadata"></video></div>
 <div class="ctl"></div>
 </section>
 <section data-mm data-fps="30" data-nf="900">
-<h2>Башня · B — на здании</h2>
-<div class="stage "><video data-src="s/bash_B_maket.mp4" playsinline muted loop preload="metadata"></video></div>
+<h2>Башня Останкино — на здании</h2>
+<div class="stage "><video data-src="s/bash_maket.mp4" playsinline muted loop preload="metadata"></video></div>
 <div class="ctl"></div>
 </section>
 <p style="margin:28px 0 0;text-align:center;color:#5d635b;font-size:12px">GeoHax · тестовая страница</p>
 </main>
 <script>
-(()=>{const VQ='?v=cmp1';
+(()=>{const VQ='?v=sv2';
 document.querySelectorAll('section[data-mm]').forEach(sec=>{const v=sec.querySelector('video'),ctl=sec.querySelector('.ctl'),FPS=+sec.dataset.fps,F=1/FPS,NF=+sec.dataset.nf,stage=sec.querySelector('.stage');
   const ld=()=>{if(!v.getAttribute('src'))v.src=v.dataset.src+VQ};
   const set=s=>{ld();v.currentTime=Math.min(Math.max(0,s),(v.duration||NF/FPS)-0.001)};
