@@ -1,80 +1,94 @@
-<!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Сбер · мастера</title>
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<title>Умное кольцо</title>
 <style>
-:root{--bg:#0b0c0b;--fg:#eef0ea;--mut:#8b9286;--ac:#B2FF66;--line:#2e332c}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 -apple-system,system-ui,sans-serif}
-main{max-width:1500px;margin:0 auto;padding:28px 16px 48px}
-h1{font-size:24px;margin:0 0 26px;font-weight:600}
-h2.blk{font-size:20px;margin:34px 0 14px;padding-top:14px;border-top:1px solid var(--line)}
-section{margin:0 0 30px}
-h3{font-size:16px;margin:0 0 8px;font-weight:600}
-.stage{overflow-x:auto;background:#000;border-radius:8px;display:flex;justify-content:center}
-.stage video{display:block;max-width:100%}
-.wide video{width:100%;min-width:900px}
-.tall video{max-height:82vh;width:auto}
-.par{color:var(--mut);font-size:13px;margin:8px 0 0}
-.tl{display:flex;align-items:center;gap:10px;margin:10px 0 6px}
-.tl input[type=range]{flex:1;accent-color:var(--ac);height:22px}
-.t{color:var(--mut);font-variant-numeric:tabular-nums;font-size:13px;white-space:nowrap;min-width:90px;text-align:right}
-.ctl{display:flex;flex-wrap:wrap;gap:6px}
-.ctl button{background:#1c1f1b;color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:6px 10px;cursor:pointer;font:inherit;font-size:13px}
-.ctl button[aria-pressed=true]{border-color:var(--ac);color:var(--ac)}
-.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+@font-face{font-family:"SB Sans Display";src:url(https://show.geohax.pro/sber/f/sbd-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"SB Sans Text";src:url(https://show.geohax.pro/sber/f/sbt-400.woff2) format("woff2");font-weight:400;font-display:swap}
+:root{--bg:#0a0b0a;--panel:#121412;--fg:#eef0ec;--mut:#8b9189;--line:#262b25;--acc:#B2FF66;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 "SB Sans Text",system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1500px;margin:0 auto;padding:24px 16px 56px}
+h1{font:600 clamp(22px,3vw,32px)/1.15 "SB Sans Display",system-ui,sans-serif;margin:0 0 4px}
+.sub{color:var(--mut);margin:0 0 22px}
+section{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin:0 0 22px}
+h2{font:600 20px/1.2 "SB Sans Display",system-ui,sans-serif;margin:0 0 10px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+h2 small{font:400 14px "SB Sans Text",system-ui,sans-serif;color:var(--mut)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button,.ctl button{font:inherit;color:var(--fg);background:#1a1d1a;border:0;padding:8px 14px;cursor:pointer;min-height:38px}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button[aria-pressed="true"]{background:var(--acc);color:#0b0c0b;font-weight:600}
+.ctl{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.ctl button{border:1px solid var(--line);border-radius:8px}
+.ctl button[aria-pressed="true"]{border-color:var(--acc);color:var(--acc)}
+.stage{background:#000;border-radius:8px;overflow:hidden;display:flex;justify-content:center;align-items:center}
+.stage video{display:block;max-width:100%;max-height:78vh;width:auto;height:auto;background:#000}
+.stage.wide{overflow-x:auto;justify-content:flex-start}
+.stage.wide video{max-height:none;width:100%;min-width:900px}
+.meta{color:var(--mut);font-size:13px;margin:8px 0 0}
+.t{font-variant-numeric:tabular-nums;color:var(--mut);font-size:13px;margin-left:auto;align-self:center}
+.tl{display:flex;align-items:center;gap:10px;margin:10px 0 4px}
+.tl input[type=range]{flex:1;accent-color:var(--acc);height:26px;cursor:pointer}
 </style></head><body><main>
-<h1>Сбер · мастера</h1>
-<h2 class="blk">Октябрь</h2>
-<section data-fps="30" data-nf="450"><h3>Sber_Oktyabr_3232x288_30fps_15s.mp4</h3>
-<div class="stage wide"><video data-src="v/Sber_Oktyabr_3232x288_30fps_15s.mp4?v=1" poster="p/Sber_Oktyabr_3232x288_30fps_15s.jpg?v=1" playsinline muted loop preload="metadata"></video></div>
-<p class="par">3232×288 · 30 fps · 15 с · 4,5 Мбит/с · без звука</p></section>
-<h2 class="blk">Башня Останкино</h2>
-<section data-fps="30" data-nf="900"><h3>Тип 1 — без изменения яркости · Bashnya_532x880_30s_1.mp4</h3>
-<div class="stage tall"><video data-src="v/Bashnya_532x880_30s_1.mp4?v=2" poster="p/Bashnya_532x880_30s_1.jpg?v=2" playsinline muted loop preload="metadata"></video></div>
-<p class="par">532×880 · 30 fps · 30 с · без звука</p></section>
-<section data-fps="30" data-nf="900"><h3>Тип 2 — плавное появление из чёрного за 5 с · Bashnya_532x880_30s_2.mp4</h3>
-<div class="stage tall"><video data-src="v/Bashnya_532x880_30s_2.mp4?v=2" poster="p/Bashnya_532x880_30s_2.jpg?v=2" playsinline muted loop preload="metadata"></video></div>
-<p class="par">532×880 · 30 fps · 30 с · без звука</p></section>
-<section data-fps="30" data-nf="900"><h3>Тип 3 — плавный уход в чёрный за 5 с · Bashnya_532x880_30s_3.mp4</h3>
-<div class="stage tall"><video data-src="v/Bashnya_532x880_30s_3.mp4?v=2" poster="p/Bashnya_532x880_30s_3.jpg?v=2" playsinline muted loop preload="metadata"></video></div>
-<p class="par">532×880 · 30 fps · 30 с · без звука</p></section>
-<section data-fps="30" data-nf="900"><h3>Башня — на здании (тип 1)</h3>
-<div class="stage "><video data-src="v/Bashnya_maket.mp4?v=1" poster="p/Bashnya_maket.jpg?v=1" playsinline muted loop preload="metadata"></video></div>
-<p class="par">макет, 1920×1080</p></section>
-<h2 class="blk">Лужники</h2>
-<section data-fps="25" data-nf="500"><h3>Luzhniki_2416x162_20s.mp4</h3>
-<div class="stage wide"><video data-src="v/Luzhniki_2416x162_20s.mp4?v=8" poster="p/Luzhniki_2416x162_20s.jpg?v=8" playsinline muted loop preload="metadata"></video></div>
-<p class="par">2416×162 · 25 fps · 20 с · бесшовная петля · без звука</p></section>
-<section data-fps="25" data-nf="500"><h3>Лужники — на здании</h3>
-<div class="stage "><video data-src="v/Luzhniki_maket.mp4?v=8" poster="p/Luzhniki_maket.jpg?v=8" playsinline muted loop preload="metadata"></video></div>
-<p class="par">макет, 1920×1080</p></section>
+<h1>Умное кольцо</h1>
 
+<section data-mm data-fps="30" data-nf="450">
+<h2>Октябрь</h2>
+<div class="stage wide"><video data-src="v/Sber_Oktyabr_3232x288_30fps_15s.mp4" playsinline muted loop preload="metadata"></video></div>
+<div class="ctl"></div>
+</section>
+
+<section data-mm data-fps="30" data-nf="900" data-typ>
+<h2>Башня Останкино</h2>
+<div class="bar"><div class="seg"><button data-v="1" aria-pressed="true">Без затемнения</button><button data-v="2" aria-pressed="false">Появление</button><button data-v="3" aria-pressed="false">Затухание</button></div></div>
+<div class="stage"><video data-src="v/Bashnya_532x880_30s_1.mp4" playsinline muted loop preload="metadata"></video></div>
+<div class="ctl"></div>
+</section>
+
+<section data-mm data-fps="30" data-nf="900">
+<h2>Башня Останкино — на здании</h2>
+<div class="stage"><video data-src="v/Bashnya_maket.mp4" playsinline muted loop preload="metadata"></video></div>
+<div class="ctl"></div>
+</section>
+
+<section data-mm data-fps="25" data-nf="500">
+<h2>Лужники</h2>
+<div class="stage wide"><video data-src="v/Luzhniki_2416x162_20s.mp4" playsinline muted loop preload="metadata"></video></div>
+<div class="ctl"></div>
+</section>
+
+<section data-mm data-fps="25" data-nf="500">
+<h2>Лужники — на здании</h2>
+<div class="stage"><video data-src="v/Luzhniki_maket.mp4" playsinline muted loop preload="metadata"></video></div>
+<div class="ctl"></div>
+</section>
+
+<p style="margin:28px 0 0;text-align:center;color:#5d635b;font-size:12px;letter-spacing:.04em">GeoHax</p>
 </main>
 <script>
-document.querySelectorAll('section[data-fps]').forEach(sec=>{
-  const v=sec.querySelector('video'),par=sec.querySelector('.par'),FPS=+sec.dataset.fps,F=1/FPS,NF=+sec.dataset.nf;
-  const tl=document.createElement('div');tl.className='tl';
-  const r=document.createElement('input');r.type='range';r.min=0;r.max=NF-1;r.step=1;r.value=0;r.setAttribute('aria-label','Таймлайн');
-  const tm=document.createElement('span');tm.className='t';tl.append(r,tm);
-  const ctl=document.createElement('div');ctl.className='ctl';par.before(tl,ctl);
-  const ld=()=>{if(!v.getAttribute('src')){v.src=v.dataset.src;}};
-  const go=s=>{ld();v.pause();v.currentTime=Math.min(Math.max(0,s),(v.duration||999)-0.001)};
-  const b=(t,f)=>{const e=document.createElement('button');e.textContent=t;e.onclick=f;ctl.appendChild(e);return e};
-  b('⏯ Пауза',()=>{ld();v.paused?v.play():v.pause()});
-  b('◀ кадр',()=>go(v.currentTime-F));b('кадр ▶',()=>go(v.currentTime+F));
-  b('−1 с',()=>go(v.currentTime-1));b('+1 с',()=>go(v.currentTime+1));
-  const s=b('0,5×',()=>{v.playbackRate=v.playbackRate===1?0.5:1;s.setAttribute('aria-pressed',v.playbackRate!==1)});
-  b('⛶ Во весь экран',()=>{ld();(v.requestFullscreen||v.webkitEnterFullscreen).call(v)});
-  let drag=false;
-  r.addEventListener('input',()=>{drag=true;go(r.value/FPS+0.001)});
-  r.addEventListener('change',()=>{drag=false});
-  const upd=()=>{const f=Math.round(v.currentTime*FPS)%NF;if(!drag)r.value=f;tm.textContent=v.currentTime.toFixed(2)+' с';};
+(()=>{const VQ='?v=ves1';
+document.querySelectorAll('section[data-mm]').forEach(sec=>{const v=sec.querySelector('video'),ctl=sec.querySelector('.ctl'),FPS=+sec.dataset.fps,F=1/FPS,NF=+sec.dataset.nf,stage=sec.querySelector('.stage');
+  const ld=()=>{if(!v.getAttribute('src'))v.src=v.dataset.src+VQ};
+  const set=s=>{ld();v.currentTime=Math.min(Math.max(0,s),(v.duration||NF/FPS)-0.001)};
+  const go=d=>{ld();v.pause();set(v.currentTime+d)};
+  const tl=document.createElement('div');tl.className='tl';const r=document.createElement('input');r.type='range';r.min=0;r.max=NF-1;r.step=1;r.value=0;r.setAttribute('aria-label','Перемотка');
+  const tm=document.createElement('span');tm.className='t';tl.append(r,tm);ctl.before(tl);
+  let drag=false;r.addEventListener('input',()=>{drag=true;v.pause();set(r.value/FPS+0.001)});r.addEventListener('change',()=>{drag=false});
+  const b=(t,f,ti)=>{const e=document.createElement('button');e.textContent=t;e.title=ti||t;e.onclick=f;ctl.appendChild(e);return e};
+  b('⏯ Пауза',()=>{ld();v.paused?v.play():v.pause()},'Пуск / пауза');b('⏮ С начала',()=>{set(0);v.play().catch(()=>{})});
+  b('◀ кадр',()=>go(-F));b('кадр ▶',()=>go(F));b('−1 с',()=>go(-1));b('+1 с',()=>go(1));
+  const sl=b('0,5×',()=>{v.playbackRate=v.playbackRate===1?0.5:1;sl.setAttribute('aria-pressed',v.playbackRate!==1)},'Скорость 0,5×');
+  b('⛶ Во весь экран',()=>{ld();(stage.requestFullscreen||stage.webkitRequestFullscreen||v.webkitEnterFullscreen).call(stage.requestFullscreen?stage:v)});
+  const upd=()=>{const f=Math.round(v.currentTime*FPS)%NF;if(!drag)r.value=f;tm.textContent=v.currentTime.toFixed(2)+' / '+(v.duration||NF/FPS).toFixed(2)+' с · кадр '+f};
   v.addEventListener('timeupdate',upd);v.addEventListener('seeked',upd);
   v.addEventListener('click',()=>{ld();v.paused?v.play():v.pause()});
+  if(sec.hasAttribute('data-typ'))sec.querySelector('.seg').addEventListener('click',e=>{const x=e.target.closest('button');if(!x)return;
+    x.parentNode.querySelectorAll('button').forEach(y=>y.setAttribute('aria-pressed',y===x));const t=v.currentTime,p=!v.paused;
+    v.dataset.src='v/Bashnya_532x880_30s_'+x.dataset.v+'.mp4';v.src=v.dataset.src+VQ;v.addEventListener('loadedmetadata',()=>{v.currentTime=t;if(p)v.play().catch(()=>{})},{once:true});});
 });
-const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;
-  if(e.isIntersecting){ if(!v.getAttribute('src')) v.src=v.dataset.src; v.play().catch(()=>{}); }
-  else if(!v.paused) v.pause(); }),{rootMargin:'150px 0px',threshold:0.01});
-document.querySelectorAll('video[data-src]').forEach(v=>io.observe(v));
-</script></body></html>
+const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.getAttribute('src'))v.src=v.dataset.src+VQ;v.play().catch(()=>{})}else if(!v.paused)v.pause()}),{rootMargin:'150px 0px',threshold:0.01});
+document.querySelectorAll('section[data-mm] video').forEach(v=>io.observe(v));
+document.addEventListener('keydown',e=>{const v=[...document.querySelectorAll('video')].find(x=>{const q=x.getBoundingClientRect();return q.top<innerHeight&&q.bottom>0});if(!v)return;
+  const F=1/(+v.closest('section').dataset.fps||25),J=d=>{e.preventDefault();v.pause();v.currentTime=Math.min(Math.max(0,v.currentTime+d),v.duration-0.001)};
+  if(e.key===' '){e.preventDefault();v.paused?v.play():v.pause()} if(e.key==='ArrowRight')J(e.shiftKey?F:1); if(e.key==='ArrowLeft')J(e.shiftKey?-F:-1);});})();
+</script>
+</body></html>
